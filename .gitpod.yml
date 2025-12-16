@@ -1,0 +1,12 @@
+image:
+  file: .gitpod.Dockerfile
+ 
+tasks:
+  - name: Build Project
+    init: mvn -q -e -DskipTests install
+    command: mvn -q test
+ 
+vscode:
+  extensions:
+    - vscjava.vscode-java-pack
+    - formulahendry.code-runner
